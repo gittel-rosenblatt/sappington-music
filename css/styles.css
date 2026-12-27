@@ -81,6 +81,7 @@ header {
 
 header img {
     width: 60px;
+    height: auto;
     border-radius: 50%;
 }
 
@@ -106,6 +107,7 @@ main {
 
 .jay {
     height: 400px;
+    width: auto;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     margin: 0 20px 0 10px;
@@ -217,6 +219,11 @@ main {
     gap: 50px;
 }
 
+video {
+    width: 640px;
+    height: 360px;
+}
+
 .video {
     display: flex;
     flex-direction: column;
@@ -290,9 +297,9 @@ main {
 }
 
 @media (max-width: 1024px) {
-  .masonry-gallery {
-    column-count: 3;
-  }
+    .masonry-gallery {
+        column-count: 3;
+    }
 }
 
 @media (max-width: 768px) {
@@ -302,6 +309,10 @@ main {
     }
     .gallery-item {
         margin-bottom: 12px;
+    }
+
+    #load-more-btn {
+        margin-bottom: 50px;
     }
 }
 
@@ -343,4 +354,104 @@ footer {
     align-items: center;
     gap: 10px;
     padding: 10px 20px 20px 20px;
+}
+
+@media only screen and (max-width: 767px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-nav {
+        justify-content: center;
+        text-align: center;
+    }
+    
+    main {
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-self: center;
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .jay {
+        width: 280px;
+        height: auto;
+        padding: 0;
+        margin-bottom: 80px;
+    }
+    
+    .homepage-txt {
+        text-align: center;
+        gap: 40px;
+    }
+
+    .contact-txt, .about-redesign, .derek-jay, .vids {
+        padding-bottom: 80px;
+    }
+
+    .emails {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        padding: 15px;
+    }
+
+    .emails ul {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        list-style: none;
+        width: 280px;
+    }
+
+    .emails li {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        line-height: normal;
+        gap: 10px;
+    }
+
+    .person-name, .person-email {
+        align-items: center;
+    }
+
+    .person-name::after {
+        content: none; 
+    }
+
+    .about-main {
+        gap: 20px;
+    }
+
+    .about {
+        width: auto;
+    }
+
+    .songs {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .music-main {
+        gap: 20px;
+    }
+
+    .videos {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    video {
+        max-width: 280px;
+    }
+
+    .live-shows {
+        padding: 0;
+    }
 }
